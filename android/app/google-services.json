@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020455181566",
+    "project_id": "fahad-api-integration-project",
+    "storage_bucket": "fahad-api-integration-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020455181566:android:98b0b3f0ccc7aa3c88d9af",
+        "android_client_info": {
+          "package_name": "com.example.fahad_firebase_authentication_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCednqm6JcoRTkCmjpc4ANoRg02UfNVN-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
